@@ -1,0 +1,5 @@
+In this project, I developed a Customer Review NLP Analyzer using Python, Streamlit, NLTK, spaCy, and Scikit-learn. The application accepts customer reviews and performs three types of text analysis: sentiment analysis, keyword extraction, and named entity recognition.
+
+The sentiment analysis component identifies the overall emotional tone of a review. The keyword extraction component highlights important topics, while named entity recognition identifies people, organizations, locations, and other entities mentioned in the text.
+
+This project demonstrates how multiple NLP techniques can be integrated into a single application to transform unstructured customer feedback into useful information. In a real-world business environment, this type of application could help organizations understand customer experiences, identify recurring issues, and improve products and services.
