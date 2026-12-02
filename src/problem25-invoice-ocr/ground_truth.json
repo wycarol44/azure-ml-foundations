@@ -1,0 +1,16 @@
+{
+  "invoice_001.png": {
+    "invoice_number": "INV-1001",
+    "invoice_date": "12/01/2026",
+    "vendor": "ABC Supplies Inc.",
+    "customer": "XYZ Healthcare",
+    "total_amount": "1250.00"
+  },
+  "invoice_002.png": {
+    "invoice_number": "INV-1002",
+    "invoice_date": "12/02/2026",
+    "vendor": "Office Solutions LLC",
+    "customer": "Boston Medical Group",
+    "total_amount": "850.50"
+  }
+}
