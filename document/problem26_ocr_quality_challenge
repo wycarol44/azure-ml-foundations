@@ -1,0 +1,15 @@
+12. Key Concepts to Remember
+Concept	What you learned
+OCR	Convert images into machine-readable text
+Image Degradation	Blur, rotation, lighting, noise
+Image Preprocessing	Improve image quality before OCR
+CER	Character-level recognition error
+WER	Word-level recognition error
+Benchmarking	Compare system performance across conditions
+Robustness	Maintain performance under changing input conditions
+
+Connection to AI Safety: This lab introduces a fundamental concept in AI evaluation: a system may perform well under ideal conditions but fail when inputs change. Robustness testing is important not only for OCR, but also for computer vision, NLP, and AI systems used in high-impact environments.
+
+One important technical limitation: CER and WER measure transcription quality, not whether extracted invoice fields are semantically correct. For example, OCR may recognize every character but assign an amount to the wrong field. That is why Problem 25's field-level evaluation and Problem 26's image-quality evaluation complement each other.
+
+Suggested next step: Run the experiment first with the five baseline images. Then try the six challenges and document which preprocessing methods actually help rather than assuming they will.
