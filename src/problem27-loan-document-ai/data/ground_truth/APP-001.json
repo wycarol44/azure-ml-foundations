@@ -1,0 +1,15 @@
+{
+  "application_id": "APP-001",
+  "applicant_name": "Alex Morgan",
+  "date_of_birth": "01/15/1990",
+  "loan_amount": 25000,
+  "annual_income": 72000,
+  "employer": "Northstar Solutions",
+  "monthly_housing_expense": 1800,
+  "documents": [
+    "application_form",
+    "government_id",
+    "pay_stub",
+    "bank_statement"
+  ]
+}
