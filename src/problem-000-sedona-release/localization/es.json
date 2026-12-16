@@ -1,0 +1,77 @@
+{
+  "app_title": "Soltar",
+  "tagline": "Una reflexión guiada y amable en varios idiomas",
+  "intro": "Tómate un momento para observar lo que está ocurriendo en ti. No hay respuestas correctas y puedes pausar o salir cuando quieras.",
+  "about_title": "Sobre esta experiencia",
+  "about_text": "Esta breve experiencia de reflexión está inspirada en algunas ideas del método Sedona. Es un prototipo educativo, no un programa oficial del método Sedona ni un sustituto de la terapia o la atención médica.",
+  "safety_title": "Una nota sobre la elección y el bienestar",
+  "safety_text": "No tienes que soltar, cambiar, explicar ni siquiera nombrar una emoción. Si prestar atención a tu interior te resulta incómodo, detente y orienta tu atención al entorno. Si no te sientes a salvo o necesitas apoyo, contacta con alguien de confianza o con un servicio local adecuado.",
+  "exit_button": "Terminar sesión",
+  "completion_title": "Gracias por dedicarte este momento.",
+  "completion_text": "No necesitas sentirte diferente para completar esta reflexión. Puedes continuar con tu día a tu propio ritmo.",
+  "restart_button": "Comenzar de nuevo",
+  "step_counter": "Paso {current} de {total}",
+  "choose_prompt": "Elige la respuesta que más se acerque a lo que sientes, o salta este paso.",
+  "back_button": "Atrás",
+  "skip_button": "Omitir",
+  "continue_button": "Continuar",
+  "skipped_label": "Omitido",
+  "privacy_note": "Privacidad: las respuestas permanecen en esta sesión del navegador y este prototipo no las guarda en una base de datos del servidor.",
+  "steps": [
+    {
+      "question": "¿Qué notas en este momento?",
+      "supporting_text": "Puedes notar una emoción, un pensamiento, una sensación corporal o nada en particular.",
+      "options": [
+        "Ansiedad",
+        "Miedo",
+        "Frustración",
+        "Tristeza",
+        "Agobio",
+        "Calma",
+        "Otra cosa",
+        "No estoy seguro/a"
+      ]
+    },
+    {
+      "question": "¿Puedes permitir que esta experiencia esté aquí por un momento?",
+      "supporting_text": "Esto no significa que te guste ni que estés de acuerdo. Solo significa observarla sin tener que luchar contra ella.",
+      "options": [
+        "Sí",
+        "Un poco",
+        "No",
+        "No estoy seguro/a"
+      ]
+    },
+    {
+      "question": "¿Estarías dispuesto/a a dejar ir un poco de este sentimiento?",
+      "supporting_text": "No hay presión para responder que sí. Puedes estar dispuesto/a, no estarlo o tener dudas.",
+      "options": [
+        "Sí",
+        "Quizás",
+        "No",
+        "No estoy seguro/a"
+      ]
+    },
+    {
+      "question": "Si estás dispuesto/a, ¿cuándo podrías dejarlo ir?",
+      "supporting_text": "Puedes elegir ahora, más tarde o no hacerlo. Todas las respuestas son válidas.",
+      "options": [
+        "Ahora",
+        "Más tarde",
+        "Aún no estoy preparado/a",
+        "No estoy seguro/a"
+      ]
+    },
+    {
+      "question": "¿Qué notas ahora?",
+      "supporting_text": "Puede haber un cambio, ningún cambio o una experiencia diferente. No necesitas juzgarla.",
+      "options": [
+        "Me siento un poco más ligero/a",
+        "Me siento igual",
+        "Algo se siente diferente",
+        "Me siento más incómodo/a",
+        "No estoy seguro/a"
+      ]
+    }
+  ]
+}

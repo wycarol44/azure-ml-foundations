@@ -1,0 +1,77 @@
+{
+  "app_title": "Let Go",
+  "tagline": "A gentle, multilingual guided reflection",
+  "intro": "Take a moment to notice what is happening for you. There is no right answer, and you can pause or leave at any time.",
+  "about_title": "About this experience",
+  "about_text": "This is a brief self-reflection experience inspired by ideas from the Sedona Method. It is an educational prototype, not an official Sedona Method program or a substitute for therapy or medical care.",
+  "safety_title": "A note about choice and wellbeing",
+  "safety_text": "You do not have to release, change, explain, or even name a feeling. If focusing inward feels uncomfortable, stop and orient to your surroundings. If you feel unsafe or need support, contact someone you trust or an appropriate local support service.",
+  "exit_button": "End session",
+  "completion_title": "Thank you for taking this moment.",
+  "completion_text": "You do not need to feel different for this reflection to be complete. You can simply return to your day.",
+  "restart_button": "Start again",
+  "step_counter": "Step {current} of {total}",
+  "choose_prompt": "Choose the response that feels closest, or skip this step.",
+  "back_button": "Back",
+  "skip_button": "Skip",
+  "continue_button": "Continue",
+  "skipped_label": "Skipped",
+  "privacy_note": "Privacy: answers stay in this browser session and are not sent to a server-side database by this prototype.",
+  "steps": [
+    {
+      "question": "What are you noticing right now?",
+      "supporting_text": "You might notice an emotion, a thought, a body sensation, or nothing in particular.",
+      "options": [
+        "Anxious",
+        "Afraid",
+        "Frustrated",
+        "Sad",
+        "Overwhelmed",
+        "Calm",
+        "Something else",
+        "I’m not sure"
+      ]
+    },
+    {
+      "question": "Can you allow this experience to be here, just for a moment?",
+      "supporting_text": "This does not mean you like it or agree with it. It simply means noticing it without having to fight it.",
+      "options": [
+        "Yes",
+        "A little",
+        "No",
+        "I’m not sure"
+      ]
+    },
+    {
+      "question": "Would you be willing to let some of this feeling go?",
+      "supporting_text": "There is no pressure to say yes. You can be willing, unwilling, or uncertain.",
+      "options": [
+        "Yes",
+        "Maybe",
+        "No",
+        "I’m not sure"
+      ]
+    },
+    {
+      "question": "If you are willing, when might you let it go?",
+      "supporting_text": "You can choose now, later, or not at all. Any answer is acceptable.",
+      "options": [
+        "Now",
+        "Later",
+        "I’m not ready",
+        "I’m not sure"
+      ]
+    },
+    {
+      "question": "What do you notice now?",
+      "supporting_text": "There may be a change, no change, or a different experience. You do not need to judge it.",
+      "options": [
+        "I feel a little lighter",
+        "It feels about the same",
+        "Something feels different",
+        "I feel more uncomfortable",
+        "I’m not sure"
+      ]
+    }
+  ]
+}
