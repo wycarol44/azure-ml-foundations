@@ -1,35 +1,31 @@
-"""Session-state initialization and navigation helpers."""
+"""Session state helpers. Nothing here writes to a database."""
+from __future__ import annotations
+import streamlit as st
 
-def initialize_session(state):
+def initialize_session() -> None:
     defaults = {
-        "language": "en",
-        "step_index": 0,
+        "stage_id": "arrival",
         "answers": {},
-        "finished": False,
+        "started": False,
+        "completed": False,
+        "show_summary": False,
     }
     for key, value in defaults.items():
-        if key not in state:
-            state[key] = value
+        if key not in st.session_state:
+            st.session_state[key] = value
 
-def save_answer(state, step_index, answer):
-    state.answers[step_index] = answer
+def save_answer(key: str, value) -> None:
+    st.session_state.answers[key] = value
 
-def go_to_previous_step(state):
-    state.step_index = max(0, state.step_index - 1)
+def answer(key: str, default=None):
+    return st.session_state.answers.get(key, default)
 
-def go_to_next_step(state, total_steps):
-    state.step_index = min(total_steps, state.step_index + 1)
+def go_to(stage_id: str) -> None:
+    st.session_state.stage_id = stage_id
 
-def skip_step(state, step_index, skipped_label, total_steps):
-    save_answer(state, step_index, skipped_label)
-    go_to_next_step(state, total_steps)
-
-def end_session(state):
-    state.step_index = 0
-    state.answers = {}
-    state.finished = True
-
-def restart_session(state):
-    state.step_index = 0
-    state.answers = {}
-    state.finished = False
+def restart_session() -> None:
+    st.session_state.stage_id = "arrival"
+    st.session_state.answers = {}
+    st.session_state.started = False
+    st.session_state.completed = False
+    st.session_state.show_summary = False

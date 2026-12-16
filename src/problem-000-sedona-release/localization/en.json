@@ -1,77 +1,131 @@
 {
-  "app_title": "Let Go",
-  "tagline": "A gentle, multilingual guided reflection",
-  "intro": "Take a moment to notice what is happening for you. There is no right answer, and you can pause or leave at any time.",
-  "about_title": "About this experience",
-  "about_text": "This is a brief self-reflection experience inspired by ideas from the Sedona Method. It is an educational prototype, not an official Sedona Method program or a substitute for therapy or medical care.",
-  "safety_title": "A note about choice and wellbeing",
-  "safety_text": "You do not have to release, change, explain, or even name a feeling. If focusing inward feels uncomfortable, stop and orient to your surroundings. If you feel unsafe or need support, contact someone you trust or an appropriate local support service.",
-  "exit_button": "End session",
-  "completion_title": "Thank you for taking this moment.",
-  "completion_text": "You do not need to feel different for this reflection to be complete. You can simply return to your day.",
-  "restart_button": "Start again",
-  "step_counter": "Step {current} of {total}",
-  "choose_prompt": "Choose the response that feels closest, or skip this step.",
-  "back_button": "Back",
-  "skip_button": "Skip",
-  "continue_button": "Continue",
-  "skipped_label": "Skipped",
-  "privacy_note": "Privacy: answers stay in this browser session and are not sent to a server-side database by this prototype.",
-  "steps": [
-    {
-      "question": "What are you noticing right now?",
-      "supporting_text": "You might notice an emotion, a thought, a body sensation, or nothing in particular.",
+  "app_title": "Make a Little Space | Guided Self-Reflection",
+  "subtitle": "A self-reflection exercise inspired by selected ideas from the Sedona Method. Move at your own pace; you may skip or stop at any time.",
+  "language": "Language",
+  "progress": "Stage {current} of {total}",
+  "back": "Back",
+  "skip": "Skip",
+  "continue": "Continue",
+  "finish": "Finish",
+  "start": "Begin",
+  "restart": "Start again",
+  "end_now": "End now",
+  "privacy": "Privacy: This version does not use a database. Your answers are held in the current Streamlit session state; when deployed, data is processed by the server running the app. Avoid entering names, contact details, or other identifying sensitive information.",
+  "not_therapy": "This is not therapy, diagnosis, or crisis support, and it does not promise an emotional change. If you feel unsafe or overwhelmed, stop and seek support in your real-world environment.",
+  "time": "Suggested duration: about 15–25 minutes. You do not need to complete every stage.",
+  "stages": {
+    "arrival": {
+      "title": "1. Arrive in the present",
+      "intro": "You do not need to solve anything yet. Take a moment to notice where you are and how your body meets its surroundings.",
+      "prompt": "If comfortable, let your breathing be natural; there is no need to control it. Notice your feet on the floor, the support of the chair, or one specific sound nearby.",
+      "question": "Where would you like to place your attention?",
       "options": [
-        "Anxious",
-        "Afraid",
-        "Frustrated",
-        "Sad",
-        "Overwhelmed",
-        "Calm",
-        "Something else",
-        "I’m not sure"
+        "Breathing",
+        "The feeling of your body being supported",
+        "Sounds or the surrounding environment",
+        "Nowhere in particular; simply pause"
       ]
     },
-    {
-      "question": "Can you allow this experience to be here, just for a moment?",
-      "supporting_text": "This does not mean you like it or agree with it. It simply means noticing it without having to fight it.",
+    "awareness": {
+      "title": "2. Notice what is here",
+      "intro": "Rather than explaining why, describe what is actually present right now.",
+      "emotion_label": "What feeling is most noticeable? (You may write freely)",
+      "emotion_placeholder": "For example: anxious, disappointed, irritated, blank, calm, or hard to name…",
+      "body_label": "Where do you notice it in your body?",
+      "body_placeholder": "For example: tight chest, tense shoulders, heavy stomach; or “no clear sensation.”",
+      "intensity_label": "On a scale from 0–10, how strong is it right now?",
+      "gentle": "You do not need to make the feeling smaller or find the perfect word. Noticing even a little is enough."
+    },
+    "acceptance": {
+      "title": "3. Allow it to be here for now",
+      "intro": "Allowing does not mean liking, agreeing, or giving up action. It means not fighting the present feeling for a moment.",
+      "prompt": "You might silently say: “This feeling is here right now.” Notice whether that feels natural, difficult, or neutral.",
+      "question": "When you try allowing it to be here, what is closest to your experience?",
+      "options": [
+        "I can allow it to be here",
+        "Part of me can; part of me resists",
+        "I do not want to, or cannot right now",
+        "I do not notice much"
+      ],
+      "resistance_label": "If there is resistance, what is it like? (Optional)",
+      "resistance_placeholder": "For example: fear of losing control; a sense of unfairness; not wanting to accept what happened; or something else."
+    },
+    "exploration": {
+      "title": "4. Explore gently",
+      "intro": "This stage is optional. Not every emotion has a hidden answer, and you do not need to force an explanation.",
+      "question": "If you are willing to look a little closer, what matters especially to you in this situation?",
+      "options": [
+        "Safety or certainty",
+        "Being understood, respected, or acknowledged",
+        "Connection or belonging",
+        "Autonomy, choice, or control",
+        "Fairness or boundaries",
+        "A practical problem needs attention",
+        "Not sure yet",
+        "Not now"
+      ],
+      "open_label": "Anything else you would like to add? (Optional)",
+      "open_placeholder": "Write any facts, expectations, concerns, or needs you notice. It does not need to be polished.",
+      "gentle": "If exploring feels uncomfortable, choosing “Not now” is completely okay. Some situations call for practical action, not only inner adjustment."
+    },
+    "willingness": {
+      "title": "5. Notice whether you are willing to loosen a little",
+      "intro": "“Letting go” is not a command. It does not require forgiveness, forgetting, or accepting unfair treatment.",
+      "question": "Right now, are you willing to loosen your grip on this feeling just a little?",
       "options": [
         "Yes",
-        "A little",
+        "Not sure",
         "No",
-        "I’m not sure"
+        "Not right now"
+      ],
+      "followup": "If your answer is unsure or no, you do not need to change it. You can simply notice that answer."
+    },
+    "letting_go": {
+      "title": "6. Make room for a quiet pause",
+      "intro": "You do not need to keep answering questions. Let the experience have a little space.",
+      "steps": [
+        "Notice the feeling as it is; do not try to change it.",
+        "If you notice tension, see whether it can be here as it is.",
+        "Gently ask: Can I loosen a little right now? No positive answer is required.",
+        "Rest quietly for a few natural breaths."
+      ],
+      "pause_title": "Take a little time",
+      "pause_instruction": "After reading the prompts, pause quietly for 30–60 seconds if you wish. There is no breathing technique to master and no correct state to reach.",
+      "pause_button": "I have paused for a moment (optional)"
+    },
+    "reflection": {
+      "title": "7. Notice again, without grading yourself",
+      "intro": "This comparison is information, not a test of success. The feeling may be stronger, weaker, or unchanged.",
+      "intensity_label": "How strong is the feeling now?",
+      "outcome_label": "Overall, which best describes the experience at the end?",
+      "outcomes": [
+        "A little lighter",
+        "No major change",
+        "More intense",
+        "A different feeling emerged",
+        "Hard to say"
+      ],
+      "insight_label": "Did you notice anything? (Optional)",
+      "insights": [
+        "I can identify the feeling more clearly",
+        "I noticed an important need or expectation",
+        "I noticed some resistance to the feeling",
+        "I noticed a practical issue that needs attention",
+        "No particular new insight",
+        "Something else"
       ]
     },
-    {
-      "question": "Would you be willing to let some of this feeling go?",
-      "supporting_text": "There is no pressure to say yes. You can be willing, unwilling, or uncertain.",
-      "options": [
-        "Yes",
-        "Maybe",
-        "No",
-        "I’m not sure"
-      ]
-    },
-    {
-      "question": "If you are willing, when might you let it go?",
-      "supporting_text": "You can choose now, later, or not at all. Any answer is acceptable.",
-      "options": [
-        "Now",
-        "Later",
-        "I’m not ready",
-        "I’m not sure"
-      ]
-    },
-    {
-      "question": "What do you notice now?",
-      "supporting_text": "There may be a change, no change, or a different experience. You do not need to judge it.",
-      "options": [
-        "I feel a little lighter",
-        "It feels about the same",
-        "Something feels different",
-        "I feel more uncomfortable",
-        "I’m not sure"
-      ]
+    "integration": {
+      "title": "8. Return to daily life with awareness",
+      "intro": "You do not need to hold on to the state you reached during this exercise. Consider how you would like to care for yourself or address something practical next.",
+      "question": "What might be one small, realistic next step? (Optional)",
+      "placeholder": "For example: rest for ten minutes, talk with someone you trust, write down a boundary to communicate, or handle one practical task…",
+      "closing": "Whether or not your feelings changed, you do not need to label this a success or failure. You spent some time paying attention to your experience."
     }
-  ]
+  },
+  "summary_title": "Your reflection recap",
+  "summary_intro": "This recap only organizes what you entered or selected. It is not an assessment of your psychological state.",
+  "summary_empty": "You did not leave answers to summarize, and that is okay.",
+  "summary_closing": "Thank you for making this time for yourself. You may take one observation with you, or take nothing at all.",
+  "end_confirm": "End this session now? You may stop without completing every stage."
 }
