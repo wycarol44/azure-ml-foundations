@@ -1,0 +1,131 @@
+{
+  "app_title": "Haz un poco de espacio | Reflexión guiada",
+  "subtitle": "Un ejercicio de autoobservación inspirado en algunas ideas del Método Sedona. Ve a tu ritmo; puedes omitir pasos o detenerte cuando quieras.",
+  "language": "Idioma",
+  "progress": "Etapa {current} de {total}",
+  "back": "Atrás",
+  "skip": "Omitir",
+  "continue": "Continuar",
+  "finish": "Terminar",
+  "start": "Comenzar",
+  "restart": "Empezar de nuevo",
+  "end_now": "Terminar ahora",
+  "privacy": "Privacidad: Esta versión no usa una base de datos. Tus respuestas permanecen en el estado de la sesión actual de Streamlit; al desplegarla, el servidor que ejecuta la aplicación procesa los datos. Evita introducir nombres, datos de contacto u otra información sensible que te identifique.",
+  "not_therapy": "Esto no es terapia, diagnóstico ni apoyo en crisis, y no promete un cambio emocional. Si no te sientes a salvo o te sientes abrumado, detente y busca apoyo en tu entorno real.",
+  "time": "Duración sugerida: unos 15–25 minutos. No es necesario completar todas las etapas.",
+  "stages": {
+    "arrival": {
+      "title": "1. Llegar al presente",
+      "intro": "Todavía no necesitas resolver nada. Observa dónde estás y cómo tu cuerpo entra en contacto con el entorno.",
+      "prompt": "Si te resulta cómodo, deja que la respiración sea natural; no necesitas controlarla. Nota los pies en el suelo, el apoyo de la silla o un sonido cercano.",
+      "question": "¿Dónde te gustaría colocar la atención?",
+      "options": [
+        "La respiración",
+        "El cuerpo y su apoyo",
+        "Los sonidos o el entorno",
+        "En ningún lugar en particular; solo hacer una pausa"
+      ]
+    },
+    "awareness": {
+      "title": "2. Observar lo que está presente",
+      "intro": "En vez de explicar por qué, describe lo que realmente está presente ahora.",
+      "emotion_label": "¿Qué emoción notas más? (Puedes escribir libremente)",
+      "emotion_placeholder": "Por ejemplo: ansiedad, decepción, irritación, vacío, calma o algo difícil de nombrar…",
+      "body_label": "¿Dónde la notas en el cuerpo?",
+      "body_placeholder": "Por ejemplo: pecho tenso, hombros rígidos, estómago pesado; o “ninguna sensación clara”.",
+      "intensity_label": "De 0 a 10, ¿qué intensidad tiene ahora?",
+      "gentle": "No necesitas reducir la emoción ni encontrar la palabra perfecta. Notar un poco ya es suficiente."
+    },
+    "acceptance": {
+      "title": "3. Permitir que esté aquí por ahora",
+      "intro": "Permitir no significa gustar, estar de acuerdo ni renunciar a actuar. Significa no luchar por un momento contra la emoción presente.",
+      "prompt": "Puedes decirte en silencio: “Esta emoción está aquí ahora”. Observa si te resulta natural, difícil o neutral.",
+      "question": "Al intentar permitir que esté aquí, ¿qué se acerca más a tu experiencia?",
+      "options": [
+        "Puedo permitir que esté aquí",
+        "Una parte puede y otra se resiste",
+        "No quiero o no puedo ahora",
+        "No noto mucho"
+      ],
+      "resistance_label": "Si hay resistencia, ¿cómo es? (Opcional)",
+      "resistance_placeholder": "Por ejemplo: miedo a perder el control; sensación de injusticia; no querer aceptar lo ocurrido; u otra cosa."
+    },
+    "exploration": {
+      "title": "4. Explorar con suavidad",
+      "intro": "Esta etapa es opcional. No todas las emociones esconden una respuesta y no tienes que forzar una explicación.",
+      "question": "Si quieres mirar un poco más, ¿qué es especialmente importante para ti en esta situación?",
+      "options": [
+        "Seguridad o certeza",
+        "Ser comprendido, respetado o reconocido",
+        "Conexión o pertenencia",
+        "Autonomía, elección o control",
+        "Justicia o límites",
+        "Hay un problema práctico que atender",
+        "Aún no lo sé",
+        "Ahora no"
+      ],
+      "open_label": "¿Algo más que quieras añadir? (Opcional)",
+      "open_placeholder": "Escribe hechos, expectativas, preocupaciones o necesidades que notes. No hace falta redactarlo perfectamente.",
+      "gentle": "Si explorar resulta incómodo, elegir “Ahora no” está perfectamente bien. Algunas situaciones requieren acciones concretas, no solo ajustes internos."
+    },
+    "willingness": {
+      "title": "5. Observar si quieres aflojar un poco",
+      "intro": "“Soltar” no es una orden. No exige perdonar, olvidar ni aceptar un trato injusto.",
+      "question": "En este momento, ¿estarías dispuesto a aflojar un poco el agarre sobre esta emoción?",
+      "options": [
+        "Sí",
+        "No estoy seguro",
+        "No",
+        "Ahora no"
+      ],
+      "followup": "Si tu respuesta es duda o no, no necesitas cambiarla. Puedes simplemente observarla."
+    },
+    "letting_go": {
+      "title": "6. Dejar espacio para una pausa",
+      "intro": "No necesitas seguir respondiendo preguntas. Deja un poco de espacio a la experiencia.",
+      "steps": [
+        "Observa la emoción tal como es; no intentes cambiarla.",
+        "Si notas tensión, observa si puede estar ahí tal como está.",
+        "Pregúntate suavemente: ¿Puedo aflojar un poco ahora? No necesitas responder que sí.",
+        "Descansa en silencio durante unas respiraciones naturales."
+      ],
+      "pause_title": "Tómate un momento",
+      "pause_instruction": "Después de leer las indicaciones, puedes hacer una pausa de 30–60 segundos. No hay ninguna técnica de respiración que dominar ni un estado correcto que alcanzar.",
+      "pause_button": "He hecho una pausa (opcional)"
+    },
+    "reflection": {
+      "title": "7. Observar de nuevo, sin evaluarte",
+      "intro": "Esta comparación es información, no una prueba de éxito. La emoción puede ser más intensa, menos intensa o igual.",
+      "intensity_label": "¿Qué intensidad tiene ahora?",
+      "outcome_label": "En general, ¿qué describe mejor cómo te sientes al terminar?",
+      "outcomes": [
+        "Un poco más ligero",
+        "Sin cambios importantes",
+        "Más intenso",
+        "Surgió una emoción diferente",
+        "No lo sé"
+      ],
+      "insight_label": "¿Notaste algo? (Opcional)",
+      "insights": [
+        "Identifico la emoción con más claridad",
+        "Noté una necesidad o expectativa importante",
+        "Noté cierta resistencia a la emoción",
+        "Noté un asunto práctico que requiere atención",
+        "No hubo una nueva observación en particular",
+        "Algo más"
+      ]
+    },
+    "integration": {
+      "title": "8. Volver a la vida cotidiana con atención",
+      "intro": "No necesitas conservar el estado alcanzado durante el ejercicio. Piensa cómo te gustaría cuidarte o abordar algo práctico a continuación.",
+      "question": "¿Cuál podría ser un paso pequeño y realista? (Opcional)",
+      "placeholder": "Por ejemplo: descansar diez minutos, hablar con alguien de confianza, anotar un límite que quieras comunicar o resolver una tarea concreta…",
+      "closing": "Cambien o no tus emociones, no necesitas calificar esto como éxito o fracaso. Dedicastes un tiempo a prestar atención a tu experiencia."
+    }
+  },
+  "summary_title": "Resumen de tu reflexión",
+  "summary_intro": "Este resumen solo organiza lo que escribiste o seleccionaste. No es una evaluación de tu estado psicológico.",
+  "summary_empty": "No dejaste respuestas para resumir, y está bien.",
+  "summary_closing": "Gracias por reservarte este tiempo. Puedes llevarte una observación o no llevarte ninguna.",
+  "end_confirm": "¿Terminar esta sesión ahora? Puedes detenerte sin completar todas las etapas."
+}

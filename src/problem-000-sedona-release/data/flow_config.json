@@ -1,0 +1,36 @@
+{
+  "stages": [
+    {
+      "id": "arrival",
+      "duration": "2 min"
+    },
+    {
+      "id": "awareness",
+      "duration": "3 min"
+    },
+    {
+      "id": "acceptance",
+      "duration": "3 min"
+    },
+    {
+      "id": "exploration",
+      "duration": "4–6 min"
+    },
+    {
+      "id": "willingness",
+      "duration": "2 min"
+    },
+    {
+      "id": "letting_go",
+      "duration": "3–5 min"
+    },
+    {
+      "id": "reflection",
+      "duration": "2 min"
+    },
+    {
+      "id": "integration",
+      "duration": "2 min"
+    }
+  ]
+}
